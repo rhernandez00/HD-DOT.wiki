@@ -16,11 +16,13 @@ The acquisition of an HD-DOT image requires developing a procedures that can be 
 The device consists on a cap with tiles that contain the sensors and emitters. Part of the data processing requires the localization of the tiles in a 3D space. Sruthi Srinivasan explained me a solution for this problem which consisted on using stickers with the shape of a triangle and detecting the edges by searching for the color on the stickers. Based on this idea, I developed my own design of a sticker.
 
 ![Sticker example, two hexagons with colored dots](https://github.com/rhernandez00/HD-DOT/blob/main/images/stickers01.png)
+
 _Example sticker for tiles 1 and 6._
 
 
 The magenta, yellow and blue dots on the corners are used to localize the sticker.
 ![one hexagons with magenta, yellow and blue dots](https://github.com/rhernandez00/HD-DOT/blob/main/images/stickers02.png)
+
 _Dots used for localization_
 
 
