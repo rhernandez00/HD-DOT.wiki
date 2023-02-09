@@ -9,7 +9,6 @@ The acquisition of an HD-DOT image requires developing a procedures that can be 
 
 ![Diagram showing all the parts needed for the implementation](https://github.com/rhernandez00/HD-DOT/blob/main/images/implementationSteps.png)
 
-
-
+The device consists on a cap with tiles that contain the sensors and emitters. Part of the data processing requires the localization of the tiles in a 3D space. Sruthi Srinivasan explained me a solution for this problem which consisted on using stickers with the shape of a triangle and detecting the edges by searching for the color on the stickers. Based on this idea, I developed my own design of a sticker.
 
 
