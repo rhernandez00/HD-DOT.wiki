@@ -31,5 +31,8 @@ Each sticker has four dots used to identify the tile. The dots follow a base 3 c
 [[/images/stickers03.png|Hexagon with center dots and conversion from base 3 to base 10]]
 
 
+## Data processing
 
+The following diagram describes the data processing steps I have developed so far.
 
+[[/images/dataProcessing.png|diagram representing data processing steps]]
