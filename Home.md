@@ -36,3 +36,9 @@ Each sticker has four dots used to identify the tile. The dots follow a base 3 c
 The following diagram describes the data processing steps I have developed so far.
 
 [[/images/dataProcessing.png|diagram representing data processing steps]]
+
+## Files organization and folder structure
+
+Most of the scripts and functions of the project expect certain file organization and output files generated. The following diagram explains that organization.
+
+[[/images/HD-DOTFolderStructure.png|diagram representing data processing steps]]
